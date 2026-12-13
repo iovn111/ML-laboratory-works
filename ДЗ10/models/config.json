@@ -1,0 +1,15 @@
+{
+  "model": "Случайный лес",
+  "sample_rate": 8000,
+  "clip_seconds": 0.5,
+  "nperseg": 256,
+  "hop": 128,
+  "nfft": 512,
+  "window": "periodic Hann",
+  "classes": [
+    0,
+    1,
+    2
+  ],
+  "features": "10*log10(mean_one_sided_STFT_PSD), floor=1e-12"
+}

@@ -1,0 +1,11 @@
+{
+  "url": "https://codeload.github.com/Jakobovski/free-spoken-digit-dataset/zip/26eb9aaf76e81b692f806f9140c2d2777410d7a1",
+  "commit": "26eb9aaf76e81b692f806f9140c2d2777410d7a1",
+  "archive_sha256": "beaca4fb849cad13103b2cffba913b3d7fdb5f15222da4ddd07187b3c38a757a",
+  "license": "CC BY-SA 4.0",
+  "classes": [
+    0,
+    1,
+    2
+  ]
+}
